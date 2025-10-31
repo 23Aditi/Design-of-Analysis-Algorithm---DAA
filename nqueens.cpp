@@ -46,6 +46,8 @@ void backtracking(vector<vector<int>>& grid,int n,int col,vector<vector<vector<i
 
 bool OneSolbacktracking(vector<vector<int>>& grid,int n,int col){
     if(col == n){
+        cout << "\n\nOne sol : \n";
+        print_grid(grid,n);
         return true;
     }
     for(int i = 0 ; i < n ; i++){
@@ -76,7 +78,5 @@ int main(){
         print_grid(ans[i],n);
     }
     OneSolbacktracking(grid,n,0);
-    cout << "\n\nOne sol : \n";
-    print_grid(grid,n);
 }
 
